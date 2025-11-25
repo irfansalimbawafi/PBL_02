@@ -1,0 +1,10 @@
+/home/irfan/irfann.pdf
+/home/irfan/sifor-d.pdf
+/home/irfan/HR/Documents/HR01.pdf
+/home/irfan/HR/Archives/HR01.pdf
+/home/irfan/ung.pdf
+/home/irfan/Engineering/Documents/Engineering01.pdf
+/home/irfan/Engineering/Archives/Engineering01.pdf
+/home/irfan/Marketing/Documents/Marketing01.pdf
+/home/irfan/Marketing/Archives/Marketing01.pdf
+/home/irfan/sisop.pdf
